@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ParcelScope — Property intelligence, clearly sourced</title><link rel="stylesheet" href="/styles.css?v=3"></head>
+<body>
+<header><a class="brand" href="#"><span class="mark">P</span><span>ParcelScope</span></a><nav><a href="#how">How it works</a><a href="#sources">Data sources</a><span class="prototype">Prototype</span></nav></header>
+<main>
+<section class="hero"><div class="eyebrow">PUBLIC RECORDS · ONE CLEAR VIEW</div><h1>Understand any property.</h1><p class="sub">Search an address to explore assessments, estimated market value, property facts, taxes, sales, and nearby comparables.</p>
+<form id="search"><div class="searchbox"><span class="pin">⌖</span><input id="address" autocomplete="street-address" placeholder="Enter a U.S. property address" aria-label="Property address"><button>Search property <span>→</span></button></div></form>
+<div class="examples">Try a demo: <button data-address="123 Maple Street, Austin, TX">123 Maple St, Austin</button><button data-address="456 Oak Avenue, Denver, CO">456 Oak Ave, Denver</button></div>
+<p class="coverage"><span></span> Nationwide address verification · Property-record coverage varies by county</p></section>
+<section id="state" class="state hidden"></section>
+<section id="results" class="results hidden">
+<div id="demoBanner" class="demo-banner">DEMONSTRATION RECORD <span>Values and property details below are illustrative—not real public records.</span></div>
+<div class="title-row"><div><div class="crumb">PROPERTY OVERVIEW</div><h2 id="propAddress"></h2><p id="location"></p></div><div class="updated">LAST UPDATED<br><strong id="updated"></strong></div></div>
+<div class="value-grid">
+<article class="value-card primary"><div class="label">ESTIMATED MARKET VALUE <span class="info">i</span></div><div class="big" id="market"></div><div class="range" id="range"></div><div class="bar"><i></i><b></b></div><div class="split"><span>Confidence: <strong id="confidence"></strong></span><span id="change"></span></div></article>
+<article class="value-card"><div class="label">OFFICIAL ASSESSED VALUE</div><div class="big" id="assessed"></div><div class="range" id="assessedYear"></div><div class="source-line"><span>🏛</span><div>County assessor record<br><strong id="county"></strong></div></div></article>
+</div>
+<div class="content-grid"><div>
+<section class="panel"><div class="panel-head"><h3>Property details</h3><span id="parcel"></span></div><div id="facts" class="facts"></div></section>
+<section class="panel"><div class="panel-head"><h3>Sale history</h3><span>Recorder filings</span></div><div id="sales"></div></section>
+<section class="panel"><div class="panel-head"><h3>Nearby comparable sales</h3><span>Within 0.5 miles</span></div><div id="comps" class="comps"></div></section>
+</div><aside>
+<section class="panel listing-card"><div class="panel-head"><h3>Listing status</h3><span id="listingChecked"></span></div><div id="listingStatus"></div></section>
+<section class="panel"><div class="panel-head"><h3>View records & estimates</h3><span>External websites</span></div><div id="recordLinks" class="record-links"></div><p class="external-note">External estimates may differ. Links open third-party searches; ParcelScope does not copy their data.</p></section>
+<section class="panel"><div class="panel-head"><h3>Property tax history</h3></div><div id="taxes"></div></section><section class="panel source-card"><h3>Where this data comes from</h3><div id="sourceList"></div><p>Each field should retain its source and retrieval date. Coverage and update cadence vary by jurisdiction.</p></section></aside></div>
+</section>
+<section id="how" class="how"><div class="eyebrow">HOW IT WORKS</div><h2>Transparent by design.</h2><div class="steps"><article><b>01</b><h3>Match the address</h3><p>Normalize the address and map it to the correct jurisdiction and parcel.</p></article><article><b>02</b><h3>Retrieve public records</h3><p>Query connected assessor, recorder, tax, and open-data sources.</p></article><article><b>03</b><h3>Explain the value</h3><p>Separate the official assessment from a model-based market estimate.</p></article></div></section>
+</main><footer id="sources"><div class="brand"><span class="mark">P</span><span>ParcelScope</span></div><p>Prototype only. Not an appraisal, title report, or offer to lend. Verify all information with the responsible public agency.</p></footer>
+<script src="/app.js?v=3"></script></body></html>
